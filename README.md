@@ -17,3 +17,5 @@ Un fichier .ipa installable doit être compilé et signé avec Xcode sur macOS, 
 5. Pour exporter un .ipa : **Product > Archive**, puis **Distribute App** et choisir le mode de distribution voulu (TestFlight / App Store / Ad Hoc selon ton compte).
 
 > Sans signature Apple, un .ipa ne peut pas s'installer sur un iPhone standard.
+
+Compilation IPA : GitHub Actions (workflow « Compiler Piano Facile »).
