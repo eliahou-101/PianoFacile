@@ -19,3 +19,5 @@ Un fichier .ipa installable doit être compilé et signé avec Xcode sur macOS, 
 > Sans signature Apple, un .ipa ne peut pas s'installer sur un iPhone standard.
 
 Compilation IPA : GitHub Actions (workflow « Compiler Piano Facile »).
+
+Relance compilation : 2026-12-29 17:13.
